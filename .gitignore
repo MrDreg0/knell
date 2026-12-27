@@ -1,0 +1,9 @@
+node_modules/
+release/
+output/
+.DS_Store
+.env*
+*.log
+
+# Also ignore an optional local dependency symlink.
+/node_modules

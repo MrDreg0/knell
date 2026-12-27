@@ -1,0 +1,35 @@
+{
+  "name": "knell-the-ninth-toll",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "KNELL \u00b7 The Ninth Toll \u2014 Astra-based 3D dark-fantasy idle action RPG",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "play": "node tools/serve.mjs",
+    "check": "npm test && node tools/figures-check.mjs && node tools/gait-check.mjs && node tools/gait-grip.mjs && node tools/abbey-check.mjs"
+  },
+  "dependencies": {
+    "three": "0.173.0"
+  },
+  "devDependencies": {
+    "@fontsource/alegreya-sans": "5.3.1",
+    "@fontsource/cormorant-garamond": "5.3.1",
+    "esbuild": "0.25.12",
+    "playwright": "1.56.1"
+  },
+  "license": "MIT",
+  "homepage": "https://knell.shumikhin-aa.chatgpt.site/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MrDreg0/knell.git"
+  },
+  "keywords": [
+    "astra-based",
+    "astra-6-3",
+    "idle-rpg",
+    "threejs",
+    "dark-fantasy"
+  ]
+}
